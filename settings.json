@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "beastsmp02.mcsh.gg",
-    "port": 25565,
+    "ip": "beastsmp.play.hosting",
+    "port": 25995,
     "version": "1.20.1",
     "try-creative": false
   },
