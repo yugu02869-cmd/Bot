@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "beastsmp.play.hosting",
-    "port": 25995,
+    "ip": "beastsmp.mangoohost.live",
+    "port": 20043,
     "version": "1.20.1",
     "try-creative": false
   },
